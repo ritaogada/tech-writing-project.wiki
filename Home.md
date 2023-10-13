@@ -13,4 +13,7 @@ Welcome to the tech-writing-project wiki!
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
+![good-financial-habits](https://github.com/ritaogada/tech-writing-project/assets/88630122/658c5a3f-08aa-4fd0-809e-8de46f9b67d3)
+
+
 [rita.writescontent@gmail.com](mailto:rita.writescontent@gmail.com)
