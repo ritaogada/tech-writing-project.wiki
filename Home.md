@@ -34,8 +34,13 @@ Type the following syntax:
 
 <div>
   <a href="https://www.youtube.com/watch? 
-  v=G3Cytlicv8Y&pp=ygUraG93IHRvIGVtYmVkIGEgeW91dHViZSB2aWRlbyBpbiBnaXRodWIgd2lraQ%3D%3D">How to 
-  Embed a YouTube Video in Your Technical Documentation</a>
+  v=G3Cytlicv8Y&pp=ygUraG93IHRvIGVtYmVkIGEgeW91dHViZSB2aWRlbyBpbiBnaXRodWIgd2lraQ%3D%3D">
+  <img src="https://www.google.com/imgres?imgurl=https%3A%2F%2Fopengraph.githubassets.com%2F70b434555126943c50a7f1028b32f1658382814b09235fd12ec08eb4691ed49b%2Frequarks%2Fwiki%2Fdiscussions%2F4580&tbnid=ngQkVENTDzv3OM&vet=12ahUKEwjkpejJjvWBAxX0pUwKHfM4AdUQMygIegQIARBU..i&imgrefurl=https%3A%2F%2Fgithub.com%2Frequarks%2Fwiki%2Fdiscussions%2F4580&docid=GLBTt_3HtcYCBM&w=1200&h=600&q=how%20to%20embed%20a%20youtube%20video%20in%20github%20wiki&ved=2ahUKEwjkpejJjvWBAxX0pUwKHfM4AdUQMygIegQIARBU">
+  </a>
+
+  
+
+
 </div>
   
 
